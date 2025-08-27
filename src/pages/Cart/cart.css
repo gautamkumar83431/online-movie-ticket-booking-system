@@ -1,0 +1,233 @@
+/* .cart-page {
+  padding: 20px;
+}
+
+.cart-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 20px;
+}
+
+.cart-table th, .cart-table td {
+  border: 1px solid #ddd;
+  padding: 10px;
+  text-align: center;
+}
+
+.cart-table th {
+  background-color: #333;
+  color: white;
+}
+
+.btn-remove {
+  background-color: red;
+  color: white;
+  border: none;
+  padding: 6px 10px;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.btn-remove:hover {
+  background-color: darkred;
+}
+
+.cart-total {
+  margin-top: 10px;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.btn-checkout {
+  background-color: green;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  font-size: 16px;
+  cursor: pointer;
+  border-radius: 8px;
+}
+
+.btn-checkout:hover {
+  background-color: darkgreen;
+} */
+
+/* === General Page Styling === */
+body {
+  background-color: #000000;
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* === Card Styling === */
+.card {
+  border: none;
+  max-height: 400px;
+  display: flex;
+  flex-direction: column;
+  background: #8c8787;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  overflow: hidden;
+}
+
+.card:hover {
+  transform: translateY(-5px) scale(1.02);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.15);
+}
+
+/* === Fixed Image Height (Always 200px) === */
+.card-img-top {
+  height: 200px !important; /* Always fixed */
+  min-height: 200px;
+  max-height: 300px;
+  width: 100%;
+  object-fit: cover;
+  border-bottom: 1px solid #eee;
+}
+
+/* === Card Content === */
+.card-body {
+  display: flex;
+  flex-direction: column;
+  padding: 0.75rem;
+  flex: 1;
+}
+
+/* Scrollable text if overflow */
+.card-text {
+  font-size: 0.9rem;
+  color: #555;
+  flex-grow: 1;
+  overflow-y: auto;
+  max-height: 60px; /* keeps space for price/button */
+}
+
+.card-title {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #222;
+  margin-bottom: 0.5rem;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.card-body small {
+  color: #777;
+}
+
+/* === Price & Button Alignment === */
+.card-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: transparent;
+  border-top: none;
+  padding: 0.5rem 0 0;
+}
+
+.card-body .fw-bold {
+  font-size: 1rem;
+  color: #d9534f;
+}
+
+.card-body button {
+  transition: background 0.2s ease;
+}
+
+.card-body button:hover {
+  background-color: #b52b27;
+}
+
+/* === Category Buttons === */
+.btn-outline-danger {
+  background: #000;
+  border-radius: 20px;
+  color: white;
+  padding: 5px 15px;
+  font-size: 0.9rem;
+}
+
+.btn-danger {
+  border-radius: 20px;
+  padding: 5px 15px;
+  font-size: 0.9rem;
+}
+
+/* === Cart Summary === */
+.cart-summary {
+  background: #948383;
+  border-radius: 10px;
+  border: 1px solid #eee;
+}
+
+.cart-summary h5 {
+  font-weight: 600;
+  margin-bottom: 15px;
+}
+
+.list-group-item {
+  font-size: 0.9rem;
+}
+
+.btn-outline-danger {
+  font-size: 0.8rem;
+}
+
+/* === Ticket Section === */
+.form-check-label {
+  border: 1px solid red;
+  
+  color: white;
+  background-color: rgb(0, 0, 0);
+  font-size: 0.9rem;
+}
+
+/* === Responsive Design === */
+@media (max-width: 768px) {
+  /* No image size change — stays fixed */
+  .cart-summary {
+    margin-top: 20px;
+  }
+  .btn {
+    font-size: 0.85rem;
+    padding: 5px 10px;
+  }
+}
+
+@media (max-width: 576px) {
+  .movies-title {
+    font-size: 1.4rem;
+  }
+}
+
+
+/* modal */
+
+.modal-header {
+  background-color: #f8f9fa;
+  border-bottom: 2px solid #ddd;
+}
+
+.modal-footer {
+  border-top: 2px solid #ddd;
+}
+
+.modal-body {
+  padding: 20px;
+  background-color: #fff;
+}
+
+.btn-success {
+  background-color: #28a745;
+  border: none;
+}
+
+.btn-success:hover {
+  background-color: #218838;
+}
+.mb-3{
+  color: rgb(250, 245, 245);
+}
+.container-fluid{
+  background-color: #000;
+}

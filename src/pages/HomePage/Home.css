@@ -1,0 +1,122 @@
+
+.home {
+  font-family: Arial, sans-serif;
+  background-color: #110f0f;
+}
+
+/* Hero Section */
+.hero {
+  height: 70vh;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-image 1s ease-in-out;
+}
+
+.hero-content {
+  background: rgba(0, 0, 0, 0.5);
+  padding: 30px;
+  color: white;
+  text-align: center;
+  border-radius: 10px;
+}
+
+.btn-primary {
+  background: #f39c12;
+  color: white;
+  padding: 10px 20px;
+  text-decoration: none;
+  margin-top: 15px;
+  display: inline-block;
+  border-radius: 5px;
+}
+
+.btn-primary:hover {
+  background: #e67e22;
+}
+
+/* Features Section */
+.features {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  padding: 30px;
+  flex-wrap: wrap;
+}
+
+.feature-card {
+  background: #f4f4f4;
+  padding: 20px;
+  flex: 1 1 250px;
+  text-align: center;
+  border-radius: 10px;
+}
+
+/* Call to Action */
+.cta {
+  background: #222;
+  color: white;
+  padding: 40px;
+  text-align: center;
+}
+
+.btn-secondary {
+  background: #3498db;
+  color: white;
+  padding: 10px 20px;
+  text-decoration: none;
+  display: inline-block;
+  border-radius: 5px;
+}
+
+.btn-secondary:hover {
+  background: #2980b9;
+}
+/* imege go */
+
+
+/* Marquee Section */
+.marquee-section {
+  color: white;
+  margin: 40px 0;
+  text-align: center;
+}
+
+.marquee {
+  overflow: hidden;
+  white-space: nowrap;
+  position: relative;
+  width: 100%;
+}
+
+.marquee-content {
+  background-color: #110f0f;
+  display: inline-flex;
+  animation: marquee 20s linear infinite;
+}
+
+.marquee-content img {
+  width: 200px;
+  height: 300px;
+  margin: 0 15px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+  transition: transform 0.3s;
+}
+
+.marquee-content img:hover {
+  transform: scale(1.1);
+}
+
+/* Pause animation on hover */
+.marquee:hover .marquee-content {
+  animation-play-state: paused;
+}
+
+/* Keyframes for scrolling */
+@keyframes marquee {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}

@@ -1,0 +1,103 @@
+
+.contactus {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+    color: rgb(235, 234, 234);
+  background-color: #b3bded;
+  }
+  
+  .contactus-header {
+    text-align: center;
+    margin-bottom: 30px;
+  }
+  
+  .contactus-header h1 {
+    color: #ff0000;
+  }
+  
+  .contactus-header p {
+    font-size: 1rem;
+    color: #555;
+  }
+  
+  .contactus-content {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    max-width: 1000px;
+    margin: auto;
+    flex-wrap: wrap;
+  }
+  
+  /* Contact Form */
+  .contactus-form {
+    flex: 1;
+    min-width: 300px;
+    background: #aea3a3;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+  }
+  
+  .contactus-form label {
+    font-weight: bold;
+    margin-top: 10px;
+    display: block;
+  }
+  
+  .contactus-form input,
+  .contactus-form textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    margin-bottom: 15px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+  }
+  
+  .contactus-form textarea {
+    height: 120px;
+    resize: none;
+  }
+  
+  .contactus-form button {
+    background-color: #ffcc00;
+    color: #222;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+  }
+  
+  .contactus-form button:hover {
+    background-color: #e6b800;
+  }
+  
+  /* Contact Info */
+  .contactus-info {
+    flex: 1;
+    min-width: 300px;
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+  }
+  
+  .contactus-info h2 {
+    color: #ffcc00;
+    margin-bottom: 15px;
+  }
+  
+  .contactus-info p {
+    margin: 8px 0;
+    color: #555;
+  }
+  
+  /* Responsive */
+  @media (max-width: 768px) {
+    .contactus-content {
+      flex-direction: column;
+    }
+  }
+  

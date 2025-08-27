@@ -1,0 +1,122 @@
+/* ===== Auth Page Styling ===== */
+.auth-container {
+  max-width: 520px;
+  margin: 40px auto;
+  padding: 25px;
+  background: #141010;
+  border-radius: 15px;
+  
+  box-shadow: 0px 6px 18px rgba(0, 0, 0, 0.1);
+}
+
+.mb-33 {
+  font-weight: 700;
+  font-size: 1.6rem;
+  color: #f50713; /* Netflix red */
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+
+.tab-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.tab-buttons button {
+  flex: 1;
+  min-width: 120px;
+  font-weight: 600;
+  border-radius: 25px;
+  transition: 0.3s;
+}
+
+.tab-buttons .btn-danger {
+  background: #e50914;
+  border: none;
+}
+
+.tab-buttons .btn-outline-danger:hover {
+  background: #e50914;
+  color: #fff;
+}
+
+.card {
+  border: none;
+  border-radius: 12px;
+  padding: 20px;
+  background: #fafafa;
+  box-shadow: inset 0px 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+.card .form-label {
+  font-weight: 500;
+  color: #333;
+}
+
+.card .form-control {
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+.card .form-control:focus {
+  border-color: #e50914;
+  box-shadow: 0 0 0 0.2rem rgba(229, 9, 20, 0.25);
+}
+
+.btn {
+  border-radius: 25px;
+  font-weight: 600;
+  padding: 10px 14px;
+}
+
+.btn-danger {
+  background: #e50914;
+  border: none;
+}
+
+.btn-dark {
+  background: #222;
+  border: none;
+}
+
+.btn-outline-danger {
+  border: 2px solid #e50914;
+  color: #e50914;
+}
+
+.btn-outline-danger:hover {
+  background: #e50914;
+  color: #fff;
+}
+
+.alert {
+  border-radius: 8px;
+  font-size: 0.9rem;
+}
+
+/* Forgot password section */
+.card hr {
+  border-top: 1px solid #ddd;
+  margin: 15px 0;
+}
+
+/* Small helper text */
+small.text-muted {
+  font-size: 0.8rem;
+}
+
+/* Responsive */
+@media (max-width: 576px) {
+  .auth-container {
+    margin: 20px;
+    padding: 15px;
+  }
+  .tab-buttons {
+    flex-direction: column;
+  }
+}
